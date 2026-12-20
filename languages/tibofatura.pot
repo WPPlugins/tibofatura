@@ -1,0 +1,1053 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: TiboFatura – Turkish Invoice Details for WooCommerce 1.0.18\n"
+"POT-Creation-Date: 2026-12-18T17:19:22+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: tibofatura\n"
+
+#. Plugin Name of the plugin
+#: tibofatura.php
+msgid "TiboFatura – Turkish Invoice Details for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: tibofatura.php
+msgid "Turkish invoice details for WooCommerce: individual / company billing fields with Turkish ID and tax number validation at checkout, invoice status and invoice link on orders, a printable proforma invoice, a backup of your invoice records and a \"your invoice is ready\" email."
+msgstr ""
+
+#. Author of the plugin
+#: tibofatura.php
+msgid "WebTibo"
+msgstr ""
+
+#. Author URI of the plugin
+#: tibofatura.php
+msgid "https://webtibo.com"
+msgstr ""
+
+#: inc/admin.php:32
+msgid "Overview"
+msgstr ""
+
+#: inc/admin.php:33 inc/admin.php:90 inc/admin.php:91 inc/admin.php:92
+msgid "Settings"
+msgstr ""
+
+#: inc/admin.php:34
+msgid "Tools"
+msgstr ""
+
+#: inc/admin.php:87 inc/admin.php:89
+msgid "Pages"
+msgstr ""
+
+#: inc/admin.php:89
+msgid "Orders"
+msgstr ""
+
+#: inc/admin.php:90 inc/admin.php:327
+msgid "Individual / company invoice fields"
+msgstr ""
+
+#: inc/admin.php:91 inc/admin.php:333
+msgid "Seller details (proforma)"
+msgstr ""
+
+#: inc/admin.php:92 inc/admin.php:327
+msgid "Email the customer when the invoice is ready"
+msgstr ""
+
+#: inc/admin.php:93 inc/admin.php:338
+msgid "Log level"
+msgstr ""
+
+#: inc/admin.php:94 inc/admin.php:95 inc/admin.php:96
+msgid "Actions"
+msgstr ""
+
+#: inc/admin.php:94 inc/tools.php:249
+msgid "Download settings"
+msgstr ""
+
+#: inc/admin.php:95 inc/tools.php:252
+msgid "Restore settings"
+msgstr ""
+
+#: inc/admin.php:96 inc/tools.php:254
+msgid "Invoice records"
+msgstr ""
+
+#: inc/admin.php:104 inc/admin.php:267 inc/checkout.php:199
+#: inc/checkout.php:205
+msgid "Invoice"
+msgstr ""
+
+#: inc/admin.php:105 inc/admin.php:245 inc/tools.php:270
+msgid "Order"
+msgstr ""
+
+#: inc/admin.php:106 inc/admin.php:247
+msgid "Customer"
+msgstr ""
+
+#: inc/admin.php:107 inc/admin.php:302 inc/admin.php:303
+msgid "Type"
+msgstr ""
+
+#: inc/admin.php:108 inc/admin.php:243 inc/proforma.php:83
+msgid "Total"
+msgstr ""
+
+#: inc/admin.php:109 inc/admin.php:299 inc/admin.php:300 inc/admin.php:301
+msgid "Status"
+msgstr ""
+
+#: inc/admin.php:110 inc/admin.php:246 inc/tools.php:270
+msgid "Date"
+msgstr ""
+
+#: inc/admin.php:111
+msgid "Search invoice no, order or customer"
+msgstr ""
+
+#: inc/admin.php:112
+msgid "No invoices yet"
+msgstr ""
+
+#: inc/admin.php:113
+msgid "Invoice details appear here after the first order."
+msgstr ""
+
+#: inc/admin.php:114
+msgid "Click an invoice in the list to preview it here."
+msgstr ""
+
+#: inc/admin.php:129
+msgid "Search settings or pages"
+msgstr ""
+
+#: inc/admin.php:134 inc/plugin-links.php:42
+msgid "Documentation"
+msgstr ""
+
+#: inc/admin.php:139 inc/wt-kit.php:51
+msgid "Failed"
+msgstr ""
+
+#: inc/admin.php:139
+msgid "Done"
+msgstr ""
+
+#: inc/admin.php:168
+msgid "The accountant CSV export, the order list bulk actions (export, proforma, mark as issued) and the monthly accountant report now need TiboFatura Pro 1.0.21 or later. Please update TiboFatura Pro. Your data and settings are kept."
+msgstr ""
+
+#: inc/admin.php:188
+msgid "The accountant CSV export and the order list bulk actions (export, proforma, mark as issued) have moved to TiboFatura Pro. Your orders, invoice details and settings are kept, and Tools → Invoice records still exports all invoice records."
+msgstr ""
+
+#: inc/admin.php:189
+msgid "Dismiss"
+msgstr ""
+
+#: inc/admin.php:197 inc/admin.php:352 inc/proforma.php:19 inc/tools.php:152
+msgid "Not allowed."
+msgstr ""
+
+#: inc/admin.php:235
+msgid "Subtotal"
+msgstr ""
+
+#: inc/admin.php:237
+msgid "Discount"
+msgstr ""
+
+#: inc/admin.php:240
+msgid "Shipping"
+msgstr ""
+
+#: inc/admin.php:242
+msgid "VAT"
+msgstr ""
+
+#: inc/admin.php:249 inc/admin.php:334 inc/checkout.php:54 inc/checkout.php:191
+msgid "Tax number"
+msgstr ""
+
+#: inc/admin.php:249 inc/checkout.php:32 inc/checkout.php:193
+msgid "Turkish ID number"
+msgstr ""
+
+#: inc/admin.php:255 inc/admin.php:302 inc/checkout.php:25 inc/checkout.php:187
+msgid "Company"
+msgstr ""
+
+#: inc/admin.php:255 inc/admin.php:303 inc/checkout.php:25 inc/checkout.php:187
+msgid "Individual"
+msgstr ""
+
+#: inc/admin.php:267 inc/proforma.php:55
+msgid "Proforma invoice"
+msgstr ""
+
+#: inc/admin.php:272 inc/proforma.php:95
+msgid "This is a proforma document, not an official e-Archive / e-Invoice. Your official invoice is sent separately."
+msgstr ""
+
+#: inc/admin.php:291
+msgid "Waiting for an invoice"
+msgstr ""
+
+#: inc/admin.php:292
+msgid "Issued (30 days)"
+msgstr ""
+
+#: inc/admin.php:293
+msgid "Issued in total"
+msgstr ""
+
+#: inc/admin.php:309
+msgid "Invoices and proformas"
+msgstr ""
+
+#: inc/admin.php:309
+msgid "Click a row to preview"
+msgstr ""
+
+#: inc/admin.php:310
+msgid "Preview"
+msgstr ""
+
+#: inc/admin.php:310
+msgid "Open order"
+msgstr ""
+
+#: inc/admin.php:310
+msgid "Print"
+msgstr ""
+
+#: inc/admin.php:326
+msgid "Checkout"
+msgstr ""
+
+#: inc/admin.php:327
+msgid "Turkish ID and tax number are validated at checkout."
+msgstr ""
+
+#: inc/admin.php:327
+msgid "Turkish ID number is required for individuals"
+msgstr ""
+
+#: inc/admin.php:327
+msgid "Off: customers who leave it empty are invoiced with 11111111111 (e-Archive rule)."
+msgstr ""
+
+#: inc/admin.php:327
+msgid "Show the invoice link in My Account"
+msgstr ""
+
+#: inc/admin.php:330
+msgid "Show invoice details in order emails"
+msgstr ""
+
+#: inc/admin.php:330
+msgid "Invoice type, company, tax office and tax number in the order emails. The Turkish ID number is masked in customer emails."
+msgstr ""
+
+#: inc/admin.php:331
+msgid "Require the Turkish ID number above this order total"
+msgstr ""
+
+#: inc/admin.php:332
+msgid "e-Archive rules in short"
+msgstr ""
+
+#: inc/admin.php:332
+msgid "Individual buyer without a Turkish ID number: the invoice is issued to 11111111111."
+msgstr ""
+
+#: inc/admin.php:332
+msgid "Above the legal limit, an invoice to an individual must show the real Turkish ID number. The limit changes every year; ask your accountant and enter it above (empty = no limit)."
+msgstr ""
+
+#: inc/admin.php:332
+msgid "Company buyer: 10-digit tax number (VKN) and tax office. Sole proprietors use their 11-digit Turkish ID number instead."
+msgstr ""
+
+#: inc/admin.php:332
+msgid "Foreign buyers without a Turkish ID: ask your accountant which number to use."
+msgstr ""
+
+#: inc/admin.php:334 inc/checkout.php:42 inc/checkout.php:189
+msgid "Company name"
+msgstr ""
+
+#: inc/admin.php:334 inc/checkout.php:48 inc/checkout.php:190
+msgid "Tax office"
+msgstr ""
+
+#: inc/admin.php:334
+msgid "Phone"
+msgstr ""
+
+#: inc/admin.php:334
+msgid "Email"
+msgstr ""
+
+#: inc/admin.php:334
+msgid "Address"
+msgstr ""
+
+#: inc/admin.php:337
+msgid "Logo (attachment ID)"
+msgstr ""
+
+#: inc/admin.php:337
+msgid "Accent color"
+msgstr ""
+
+#: inc/admin.php:338 inc/tools.php:265
+msgid "Log"
+msgstr ""
+
+#: inc/admin.php:339
+msgid "Errors only"
+msgstr ""
+
+#: inc/admin.php:339
+msgid "Errors and warnings"
+msgstr ""
+
+#: inc/admin.php:339
+msgid "Everything"
+msgstr ""
+
+#: inc/admin.php:339
+msgid "Everything + debug details"
+msgstr ""
+
+#: inc/admin.php:342
+msgid "You can view the log in TiboFatura → Tools."
+msgstr ""
+
+#: inc/admin.php:344
+msgid "Save"
+msgstr ""
+
+#: inc/admin.php:369
+msgid "Settings saved."
+msgstr ""
+
+#: inc/admin.php:379
+msgid "Paraşüt or Nilvera"
+msgstr ""
+
+#: inc/admin.php:379
+msgid "Automatic e-Archive / e-Invoice through your own Paraşüt or Nilvera account"
+msgstr ""
+
+#: inc/admin.php:380
+msgid "You choose when"
+msgstr ""
+
+#: inc/admin.php:380
+msgid "Choose when: on payment or when the order is completed"
+msgstr ""
+
+#: inc/admin.php:381
+msgid "Taxpayer detection"
+msgstr ""
+
+#: inc/admin.php:381
+msgid "e-Invoice taxpayers are detected automatically"
+msgstr ""
+
+#: inc/admin.php:382
+msgid "PDF to the customer"
+msgstr ""
+
+#: inc/admin.php:382
+msgid "The official PDF link is emailed to the customer and shown in My Account"
+msgstr ""
+
+#: inc/admin.php:383
+msgid "Bulk invoicing"
+msgstr ""
+
+#: inc/admin.php:383
+msgid "Issue, print proformas, export and mark as issued in bulk from the order list"
+msgstr ""
+
+#: inc/admin.php:384
+msgid "Accountant export"
+msgstr ""
+
+#: inc/admin.php:384
+msgid "CSV of any date range with base and VAT per rate and a totals row"
+msgstr ""
+
+#: inc/admin.php:385
+msgid "Report for your accountant"
+msgstr ""
+
+#: inc/admin.php:385
+msgid "Monthly invoice report emailed to your accountant automatically"
+msgstr ""
+
+#: inc/admin.php:387
+msgid "Stop typing invoices by hand."
+msgstr ""
+
+#: inc/admin.php:387
+msgid "Pro sends each WooCommerce order to your e-Archive / e-Invoice provider and delivers the official PDF to your customer. Failed invoices can be retried with one click."
+msgstr ""
+
+#: inc/admin.php:387
+msgid "Nothing in the free version is locked. Pro is a separate add-on."
+msgstr ""
+
+#: inc/admin.php:387
+msgid "Explore Pro"
+msgstr ""
+
+#: inc/admin.php:387
+msgid "Read the documentation"
+msgstr ""
+
+#: inc/checkout.php:24 inc/checkout.php:187
+msgid "Invoice type"
+msgstr ""
+
+#: inc/checkout.php:86
+msgid "Please enter the company name for the invoice."
+msgstr ""
+
+#: inc/checkout.php:89
+msgid "Please enter the tax office."
+msgstr ""
+
+#: inc/checkout.php:93
+msgid "The tax number is not valid. Sole proprietors can enter their Turkish ID number."
+msgstr ""
+
+#: inc/checkout.php:96
+msgid "The Turkish ID number is not valid."
+msgstr ""
+
+#: inc/checkout.php:98
+msgid "Please enter your Turkish ID number for the invoice."
+msgstr ""
+
+#: inc/checkout.php:101
+msgid "For orders above %s the invoice must show your Turkish ID number. Please enter it."
+msgstr ""
+
+#: inc/checkout.php:127
+msgid "Optional up to %s. Required for larger orders."
+msgstr ""
+
+#: inc/checkout.php:129
+msgid "Optional. If you leave it empty, the invoice is issued without your ID number."
+msgstr ""
+
+#: inc/checkout.php:196 inc/core.php:184 inc/order.php:45
+msgid "Invoice number"
+msgstr ""
+
+#: inc/checkout.php:224 inc/core.php:185
+msgid "View invoice"
+msgstr ""
+
+#: inc/core.php:140
+msgid "Not issued"
+msgstr ""
+
+#: inc/core.php:141
+msgid "Issued"
+msgstr ""
+
+#: inc/core.php:142 inc/wt-kit.php:59
+msgid "Cancelled"
+msgstr ""
+
+#: inc/core.php:162
+msgid "Invoice issued: %s"
+msgstr ""
+
+#: inc/core.php:182
+msgid "Your invoice for order #%s"
+msgstr ""
+
+#: inc/core.php:183
+msgid "Your invoice is ready. You can view and download it with the button below."
+msgstr ""
+
+#: inc/core.php:187
+msgid "The \"invoice is ready\" email could not be sent. Check your site email settings."
+msgstr ""
+
+#: inc/order.php:46
+msgid "Invoice link (PDF / e-Archive view)"
+msgstr ""
+
+#: inc/order.php:47
+msgid "Print proforma"
+msgstr ""
+
+#: inc/plugin-links.php:20
+msgid "Get started"
+msgstr ""
+
+#: inc/plugin-links.php:24
+msgid "Go Pro"
+msgstr ""
+
+#: inc/plugin-links.php:43
+msgid "Support"
+msgstr ""
+
+#: inc/proforma.php:34
+msgid "No orders selected."
+msgstr ""
+
+#: inc/proforma.php:42
+msgid "Proforma #%s"
+msgstr ""
+
+#: inc/proforma.php:55
+msgid "Print / save as PDF"
+msgstr ""
+
+#: inc/proforma.php:66
+msgid "PROFORMA"
+msgstr ""
+
+#: inc/proforma.php:67
+msgid "Order #%s"
+msgstr ""
+
+#: inc/proforma.php:72
+msgid "Bill to"
+msgstr ""
+
+#: inc/proforma.php:80
+msgid "Payment"
+msgstr ""
+
+#: inc/proforma.php:83
+msgid "Product"
+msgstr ""
+
+#: inc/proforma.php:83
+msgid "Qty"
+msgstr ""
+
+#: inc/proforma.php:83
+msgid "Unit price"
+msgstr ""
+
+#: inc/tools.php:157
+msgid "Invoice records exported (%d)."
+msgstr ""
+
+#: inc/tools.php:177
+msgid "Settings exported."
+msgstr ""
+
+#: inc/tools.php:190
+msgid "This is not a TiboFatura settings file."
+msgstr ""
+
+#: inc/tools.php:201 inc/tools.php:220
+msgid "Settings restored."
+msgstr ""
+
+#: inc/tools.php:213
+msgid "Choose a settings file (.json) first."
+msgstr ""
+
+#: inc/tools.php:218
+msgid "Settings restore failed:"
+msgstr ""
+
+#: inc/tools.php:234
+msgid "Log cleared."
+msgstr ""
+
+#: inc/tools.php:244
+msgid "Settings backup"
+msgstr ""
+
+#: inc/tools.php:244
+msgid "Download your settings as a file and restore them later or on another site."
+msgstr ""
+
+#: inc/tools.php:250
+msgid "Your current TiboFatura settings will be replaced with the ones in the file."
+msgstr ""
+
+#: inc/tools.php:250
+msgid "Restore settings?"
+msgstr ""
+
+#: inc/tools.php:250
+msgid "Restore"
+msgstr ""
+
+#: inc/tools.php:252
+msgid "Settings file (.json)"
+msgstr ""
+
+#: inc/tools.php:254
+msgid "Order, invoice number, status, link and dates of every invoiced order. Invoice details stay on the orders even if the plugin is deleted, because they are legal records."
+msgstr ""
+
+#: inc/tools.php:256
+msgid "Download CSV"
+msgstr ""
+
+#: inc/tools.php:256
+msgid "Download JSON"
+msgstr ""
+
+#: inc/tools.php:260
+msgid "Error"
+msgstr ""
+
+#: inc/tools.php:261
+msgid "Warning"
+msgstr ""
+
+#: inc/tools.php:262
+msgid "Info"
+msgstr ""
+
+#: inc/tools.php:263
+msgid "Debug"
+msgstr ""
+
+#: inc/tools.php:265
+msgid "The last 200 entries. Passwords and API keys are hidden. The same entries are also in WooCommerce → Status → Logs (source \"tibofatura\")."
+msgstr ""
+
+#: inc/tools.php:267
+msgid "No entries yet."
+msgstr ""
+
+#: inc/tools.php:270
+msgid "Level"
+msgstr ""
+
+#: inc/tools.php:270
+msgid "Message"
+msgstr ""
+
+#: inc/tools.php:275
+msgid "Clear the log?"
+msgstr ""
+
+#: inc/tools.php:275
+msgid "All log entries are deleted. This cannot be undone."
+msgstr ""
+
+#: inc/tools.php:275 inc/tools.php:275
+msgid "Clear log"
+msgstr ""
+
+#: inc/webtibo-others.php:21
+msgid "SEO analysis, schema and XML sitemap that understand Turkish."
+msgstr ""
+
+#: inc/webtibo-others.php:22
+msgid "Drag-and-drop contact forms with a submissions inbox."
+msgstr ""
+
+#: inc/webtibo-others.php:23
+msgid "Read and send your business email inside WordPress."
+msgstr ""
+
+#: inc/webtibo-others.php:24
+msgid "Page cache and speed optimization."
+msgstr ""
+
+#: inc/webtibo-others.php:25
+msgid "Two-factor login, login protection and security headers."
+msgstr ""
+
+#: inc/webtibo-others.php:26
+msgid "Backup, migration and restore."
+msgstr ""
+
+#: inc/webtibo-others.php:27
+msgid "Online appointment booking."
+msgstr ""
+
+#: inc/webtibo-others.php:28
+msgid "KVKK notice and cookie consent."
+msgstr ""
+
+#: inc/webtibo-others.php:29
+msgid "Shipment tracking for WooCommerce orders."
+msgstr ""
+
+#: inc/webtibo-others.php:30
+msgid "Popups and lead capture."
+msgstr ""
+
+#: inc/webtibo-others.php:31
+msgid "Invoice details for WooCommerce orders."
+msgstr ""
+
+#: inc/webtibo-others.php:129
+msgid "Back to %s"
+msgstr ""
+
+#: inc/webtibo-others.php:131
+msgid "More from WebTibo"
+msgstr ""
+
+#: inc/webtibo-others.php:132
+msgid "Other plugins, themes and services by the same team. Nothing is installed until you choose to."
+msgstr ""
+
+#: inc/webtibo-others.php:133
+msgid "Plugins"
+msgstr ""
+
+#: inc/webtibo-others.php:140
+msgid "Open"
+msgstr ""
+
+#: inc/webtibo-others.php:142 inc/webtibo-others.php:142
+msgid "Installed"
+msgstr ""
+
+#: inc/webtibo-others.php:145
+msgid "Install %s"
+msgstr ""
+
+#: inc/webtibo-others.php:145
+msgid "Install"
+msgstr ""
+
+#: inc/webtibo-others.php:147
+msgid "Details"
+msgstr ""
+
+#: inc/webtibo-others.php:151
+msgid "Themes and services"
+msgstr ""
+
+#: inc/webtibo-others.php:152
+msgid "WordPress themes"
+msgstr ""
+
+#: inc/webtibo-others.php:152
+msgid "Ready-made Turkish themes for clinics, law firms, restaurants, shops and more."
+msgstr ""
+
+#: inc/webtibo-others.php:152
+msgid "See themes"
+msgstr ""
+
+#: inc/webtibo-others.php:153
+msgid "Custom software and services"
+msgstr ""
+
+#: inc/webtibo-others.php:153
+msgid "Custom websites, software, maintenance and speed work for your business."
+msgstr ""
+
+#: inc/webtibo-others.php:153
+msgid "See services"
+msgstr ""
+
+#: inc/webtibo-theme.php:27
+msgid "Automatic"
+msgstr ""
+
+#: inc/webtibo-theme.php:28
+msgid "Light"
+msgstr ""
+
+#: inc/webtibo-theme.php:29
+msgid "Dark"
+msgstr ""
+
+#: inc/webtibo-theme.php:31
+msgid "Panel theme"
+msgstr ""
+
+#: inc/webtibo-theme.php:110
+msgid "Off"
+msgstr ""
+
+#: inc/webtibo-theme.php:111
+msgid "On"
+msgstr ""
+
+#: inc/webtibo-theme.php:113 inc/webtibo-theme.php:115
+msgid "Interface sounds"
+msgstr ""
+
+#: inc/wt-kit.php:37
+msgid "%s appointments"
+msgstr ""
+
+#: inc/wt-kit.php:38
+msgid "Unexpected server response"
+msgstr ""
+
+#: inc/wt-kit.php:39
+msgid "Cancel"
+msgstr ""
+
+#: inc/wt-kit.php:40
+msgid "Close"
+msgstr ""
+
+#: inc/wt-kit.php:41
+msgid "Clear filters"
+msgstr ""
+
+#: inc/wt-kit.php:42
+msgid "Before and after comparison slider"
+msgstr ""
+
+#: inc/wt-kit.php:43
+msgid "Collapse sidebar"
+msgstr ""
+
+#: inc/wt-kit.php:44
+msgid "Expand sidebar"
+msgstr ""
+
+#: inc/wt-kit.php:45
+msgid "Export CSV"
+msgstr ""
+
+#: inc/wt-kit.php:46
+msgid "Delete selected items?"
+msgstr ""
+
+#: inc/wt-kit.php:48
+msgid "%s items will be deleted permanently. This cannot be undone."
+msgstr ""
+
+#: inc/wt-kit.php:50
+msgid "Digit %s"
+msgstr ""
+
+#: inc/wt-kit.php:52
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+
+#: inc/wt-kit.php:53
+msgid "Filter"
+msgstr ""
+
+#: inc/wt-kit.php:54
+msgid "Free"
+msgstr ""
+
+#: inc/wt-kit.php:56
+msgid "{n}% full"
+msgstr ""
+
+#: inc/wt-kit.php:57
+msgid "Press and hold to confirm"
+msgstr ""
+
+#: inc/wt-kit.php:58
+msgid "estimating…"
+msgstr ""
+
+#: inc/wt-kit.php:60
+msgid "Job cancelled"
+msgstr ""
+
+#: inc/wt-kit.php:61
+msgid "Cancel job"
+msgstr ""
+
+#: inc/wt-kit.php:62
+msgid "Cancel this job?"
+msgstr ""
+
+#: inc/wt-kit.php:63
+msgid "Work already done is kept. You can start again later."
+msgstr ""
+
+#: inc/wt-kit.php:64
+msgid "Completed"
+msgstr ""
+
+#: inc/wt-kit.php:65
+msgid "Stopped with an error"
+msgstr ""
+
+#: inc/wt-kit.php:67
+msgid "~%s left"
+msgstr ""
+
+#: inc/wt-kit.php:68
+msgid "Ready"
+msgstr ""
+
+#: inc/wt-kit.php:69
+msgid "Keep running"
+msgstr ""
+
+#: inc/wt-kit.php:70
+msgid "Nothing yet. Each item appears here as it is processed."
+msgstr ""
+
+#: inc/wt-kit.php:71
+msgid "Paused"
+msgstr ""
+
+#: inc/wt-kit.php:72
+msgid "Running"
+msgstr ""
+
+#: inc/wt-kit.php:73
+msgid "waiting"
+msgstr ""
+
+#: inc/wt-kit.php:74
+msgid "min"
+msgstr ""
+
+#: inc/wt-kit.php:75
+msgid "s"
+msgstr ""
+
+#: inc/wt-kit.php:76
+msgid "Next page"
+msgstr ""
+
+#: inc/wt-kit.php:77
+msgid "Previous page"
+msgstr ""
+
+#: inc/wt-kit.php:78
+msgid "Nothing here yet"
+msgstr ""
+
+#: inc/wt-kit.php:79
+msgid "No results"
+msgstr ""
+
+#: inc/wt-kit.php:80
+msgid "No records match this search."
+msgstr ""
+
+#: inc/wt-kit.php:81
+msgid "Notice"
+msgstr ""
+
+#: inc/wt-kit.php:82
+msgid "Confirm"
+msgstr ""
+
+#: inc/wt-kit.php:83
+msgid "OK"
+msgstr ""
+
+#: inc/wt-kit.php:84
+msgid "move"
+msgstr ""
+
+#: inc/wt-kit.php:85
+msgid "open"
+msgstr ""
+
+#: inc/wt-kit.php:86
+msgid "Search pages and settings"
+msgstr ""
+
+#: inc/wt-kit.php:87
+msgid "Pause"
+msgstr ""
+
+#: inc/wt-kit.php:88
+msgid "Resume"
+msgstr ""
+
+#: inc/wt-kit.php:89
+msgid "Run again"
+msgstr ""
+
+#: inc/wt-kit.php:90
+msgid "Start"
+msgstr ""
+
+#: inc/wt-kit.php:91
+msgid "Remove filter"
+msgstr ""
+
+#: inc/wt-kit.php:92
+msgid "Search"
+msgstr ""
+
+#: inc/wt-kit.php:93
+msgid "Select"
+msgstr ""
+
+#: inc/wt-kit.php:94
+msgid "Select all"
+msgstr ""
+
+#: inc/wt-kit.php:95
+msgid "selected"
+msgstr ""
+
+#: inc/wt-kit.php:96
+msgid "Are you sure?"
+msgstr ""
+
+#: inc/wt-kit.php:98
+msgid "%1$s warnings, %2$s problems, %3$s days without data"
+msgstr ""
+
+#: inc/wt-kit.php:100
+msgid "Type %s to confirm"
+msgstr ""
+
+#: inc/wt-kit.php:101
+msgid "Valid address"
+msgstr ""
+
+#: inc/wt-kit.php:102
+msgid "The address looks incomplete"
+msgstr ""
+
+#: inc/wt-kit.php:103
+msgid "Looks right"
+msgstr ""
+
+#: inc/wt-kit.php:104
+msgid "Enter a server name such as smtp.example.com"
+msgstr ""
+
+#: inc/wt-kit.php:105
+msgid "Common SMTP port"
+msgstr ""
+
+#: inc/wt-kit.php:106
+msgid "Valid, but check that your provider uses it"
+msgstr ""
+
+#: inc/wt-kit.php:107
+msgid "Enter a number between 1 and 65535"
+msgstr ""
+
+#: inc/wt-kit.php:108
+msgid "This field is required"
+msgstr ""
+
+#: tibofatura.php:59
+msgid "TiboFatura needs WooCommerce to be installed and active."
+msgstr ""

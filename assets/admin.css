@@ -1,0 +1,65 @@
+/* TiboFatura: yönetim paneli (kit bileşenleri) */
+.tibofatura-ui-note.is-ok {
+	background: var(--card, #fff);
+	border: 1px solid var(--line, #e7e9f0);
+	color: var(--tx, #111827);
+	padding: 10px 14px;
+	border-radius: 10px;
+	margin: 0 0 16px;
+}
+.tibofatura-stats {
+	margin: 0 0 16px;
+}
+.tibofatura-fat {
+	display: grid;
+	grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+	gap: 16px;
+	margin: 0 0 18px;
+	align-items: start;
+}
+.tibofatura-fat .wt-k-card {
+	margin: 0;
+}
+.tibofatura-fat #tibofatura-pv {
+	min-height: 260px;
+}
+.tibofatura-sub {
+	display: block;
+	color: var(--wk-mut);
+	font-size: 11.5px;
+}
+#tibofatura-list td {
+	white-space: nowrap;
+}
+#tibofatura-list td:nth-child(2) {
+	white-space: normal;
+	min-width: 120px;
+}
+.tibofatura-beam-card {
+	margin: 0 0 16px;
+}
+.tibofatura-beam-card .wt-k-beam {
+	max-width: 520px;
+	margin: 6px auto 0;
+}
+.tibofatura-beam-card p {
+	margin: 10px 0 0;
+	text-align: center;
+}
+@media (max-width: 1200px) {
+	.tibofatura-fat {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+.wt-k-cmdk > span:not(.wt-k-kbd) {
+	flex: 1;
+	min-width: 0;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	text-align: left;
+}
+.wt-k-cmdk .wt-k-kbd {
+	white-space: nowrap;
+	flex: none;
+}
